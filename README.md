@@ -1,4 +1,8 @@
+<<<<<<< HEAD
 # InstaClone
+=======
+# Insta-mini clone for company evaluation task
+>>>>>>> a0abe46655f5f484f12d3b683a4770b789696424
 
 A full-stack Instagram clone application built with Node.js, Express, and React.
 
@@ -137,4 +141,8 @@ You can use these pre-created accounts to log in:
 ├── script/                 # Helper scripts
 │   └── seed.ts             # Data seeding logic
 ├── README.md               # This file
+<<<<<<< HEAD
 ```
+=======
+```
+>>>>>>> a0abe46655f5f484f12d3b683a4770b789696424
